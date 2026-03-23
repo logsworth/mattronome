@@ -1,5 +1,5 @@
 {
-  description = "VimSnake";
+  description = "Mattronome";
 
   nixConfig = {
     sandbox = "relaxed";
